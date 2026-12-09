@@ -1,13 +1,3 @@
-# Irene Wang | Analytics Portfolio
-
-**Data Analyst · Business Analyst**
-
-Hi, I’m Irene! I’m curious about what happens behind the numbers, especially in retail. I like checking the data, figuring out what changed, and giving people a clear place to look next.
-
-Here you’ll find projects on retail sales and returns, spoilers in movie reviews, and what keeps people playing Steam games. There’s also a little music corner at the bottom. 🎧
-
-[Analytics projects](#analytics-projects-) · [Music picks](#music-picks-)
-
 # Analytics projects 📊
 
 <table>
