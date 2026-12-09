@@ -64,46 +64,40 @@ Among Steam hits, which games retain more players than expected for their initia
 ## Music
 
 <p align="center">
-  <a href="https://open.spotify.com/track/1LzNfuep1bnAUR9skqdHCK"><img src="assets/music.svg" width="520" alt="Featured track: Fade Into You by Mazzy Star. Open in Spotify."></a>
+  <a href="https://open.spotify.com/track/1LzNfuep1bnAUR9skqdHCK"><img src="assets/music.svg" width="466" alt="Featured track: Fade Into You by Mazzy Star. Open in Spotify."></a>
 </p>
 
-<div align="center">
-<table>
-  <thead>
-    <tr>
-      <th scope="col">Dream pop &amp; indie</th>
-      <th scope="col">Rock &amp; stage</th>
-      <th scope="col">Art pop &amp; ballads</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://open.spotify.com/track/4uBzDO9wmPEXBKhfwAlMFJ">No Surprises</a><br><sub>Radiohead</sub></td>
-      <td><a href="https://open.spotify.com/track/3z8h0TU7ReDPLIbEnYhWZb">Bohemian Rhapsody</a><br><sub>Queen</sub></td>
-      <td><a href="https://open.spotify.com/track/1yrzbnupT8qq0HDgqvJqX8">Babooshka</a><br><sub>Kate Bush</sub></td>
-    </tr>
-    <tr>
-      <td><a href="https://open.spotify.com/track/0rRjGruFonCGOt0S5zAJNQ">The Other Side Of Paradise</a><br><sub>Glass Animals</sub></td>
-      <td><a href="https://open.spotify.com/track/1Bv3h7Vc4AaYA2BcSM3rVd">All I Wanted</a><br><sub>Paramore</sub></td>
-      <td><a href="https://open.spotify.com/track/4J1vA4sgG6FJ1j21UugbtH">最長的電影</a><br><sub>Jay Chou</sub></td>
-    </tr>
-    <tr>
-      <td><a href="https://open.spotify.com/track/5Qnrgqy1pAm9GyNQOgyVFz">Fourth of July</a><br><sub>Sufjan Stevens</sub></td>
-      <td><a href="https://open.spotify.com/track/6MvGz9TuT9exMFmd6PoNso">My Immortal (Band Version)</a><br><sub>Evanescence</sub></td>
-      <td><a href="https://open.spotify.com/track/6pZ9Nj3vzj1RW4ZkR9GcQ9">Living Legend</a><br><sub>Lana Del Rey</sub></td>
-    </tr>
-    <tr>
-      <td><a href="https://open.spotify.com/track/52Bg6oaos7twR7IUtEpqcE">Between The Bars</a><br><sub>Elliott Smith</sub></td>
-      <td><a href="https://open.spotify.com/track/4tMzIAFTFdqGBQLdfbPces">Haunted (Taylor’s Version)</a><br><sub>Taylor Swift</sub></td>
-      <td><a href="https://open.spotify.com/track/0MOvmhiAMrRT0cfo7yil4i">Arcadia</a><br><sub>Lana Del Rey</sub></td>
-    </tr>
-    <tr>
-      <td><a href="https://open.spotify.com/track/35E2eKIEXXnP5q9L51iOAk">The Killing Moon</a><br><sub>Echo &amp; the Bunnymen</sub></td>
-      <td><a href="https://open.spotify.com/track/49qujGctHLuEXF35sWwG2c">The Ballad of Jane Doe</a><br><sub>Emily Rohm · Ride the Cyclone</sub></td>
-      <td><a href="https://open.spotify.com/track/6zSwyetfoAPuHQR3X5g2lB">If You Lie Down With Me</a><br><sub>Lana Del Rey</sub></td>
-    </tr>
-  </tbody>
-</table>
-</div>
+<p align="center">
+  <img src="assets/music-picks.svg" width="800" alt="Fifteen music picks with album covers, grouped into dream pop and indie, rock and stage, and art pop and ballads. Open the song links below for the full track list.">
+</p>
+
+<details>
+<summary>Spotify song links</summary>
+
+**Dream pop &amp; indie**
+
+- [No Surprises](https://open.spotify.com/track/4uBzDO9wmPEXBKhfwAlMFJ) · Radiohead
+- [The Other Side Of Paradise](https://open.spotify.com/track/0rRjGruFonCGOt0S5zAJNQ) · Glass Animals
+- [Fourth of July](https://open.spotify.com/track/5Qnrgqy1pAm9GyNQOgyVFz) · Sufjan Stevens
+- [Between The Bars](https://open.spotify.com/track/52Bg6oaos7twR7IUtEpqcE) · Elliott Smith
+- [The Killing Moon](https://open.spotify.com/track/35E2eKIEXXnP5q9L51iOAk) · Echo &amp; the Bunnymen
+
+**Rock &amp; stage**
+
+- [Bohemian Rhapsody](https://open.spotify.com/track/3z8h0TU7ReDPLIbEnYhWZb) · Queen
+- [All I Wanted](https://open.spotify.com/track/1Bv3h7Vc4AaYA2BcSM3rVd) · Paramore
+- [My Immortal (Band Version)](https://open.spotify.com/track/6MvGz9TuT9exMFmd6PoNso) · Evanescence
+- [Haunted (Taylor’s Version)](https://open.spotify.com/track/4tMzIAFTFdqGBQLdfbPces) · Taylor Swift
+- [The Ballad of Jane Doe](https://open.spotify.com/track/49qujGctHLuEXF35sWwG2c) · Emily Rohm · Ride the Cyclone
+
+**Art pop &amp; ballads**
+
+- [Babooshka](https://open.spotify.com/track/1yrzbnupT8qq0HDgqvJqX8) · Kate Bush
+- [最長的電影](https://open.spotify.com/track/4J1vA4sgG6FJ1j21UugbtH) · Jay Chou
+- [Living Legend](https://open.spotify.com/track/6pZ9Nj3vzj1RW4ZkR9GcQ9) · Lana Del Rey
+- [Arcadia](https://open.spotify.com/track/0MOvmhiAMrRT0cfo7yil4i) · Lana Del Rey
+- [If You Lie Down With Me](https://open.spotify.com/track/6zSwyetfoAPuHQR3X5g2lB) · Lana Del Rey
+
+</details>
 
 <p align="center"><sub>Layout inspired by <a href="https://github.com/andyruwruw#readme">andyruwruw</a>.</sub></p>
