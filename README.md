@@ -60,4 +60,6 @@ Among Steam hits, which games retain more players than expected for their initia
 
 ## Music
 
-![Music between projects](assets/music.svg)
+[![Music between projects](assets/music.svg)](https://open.spotify.com/track/6koWevx9MqN6efQ6qreIbm)
+
+[Listen to A Walk by Tycho on Spotify](https://open.spotify.com/track/6koWevx9MqN6efQ6qreIbm)
