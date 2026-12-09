@@ -6,7 +6,7 @@ I define business metrics, check data quality, and turn analysis into decisions.
 
 My projects use transaction data, film reviews, and game data to answer questions about sales performance, spoiler detection, and player retention.
 
-[Analytics projects](#analytics-projects-) · [Music picks](#music-picks)
+[Analytics projects](#analytics-projects-) · [Music picks](#music-picks-)
 
 # Analytics projects 📊
 
@@ -56,7 +56,7 @@ My projects use transaction data, film reviews, and game data to answer question
 
 [Portfolio development plan](https://github.com/icecomfort/icecomfort/blob/main/PORTFOLIO_PLAN.md)
 
-# Music Picks
+# Music Picks 🎧
 
 <p align="center">
   <a href="https://open.spotify.com/track/1LzNfuep1bnAUR9skqdHCK"><img src="assets/music-featured.svg" width="466" alt="Featured track: Fade Into You by Mazzy Star. Open in Spotify."></a>
