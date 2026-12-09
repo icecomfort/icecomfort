@@ -4,7 +4,7 @@
 
 I define business metrics, check data quality, and turn analysis into decisions. This portfolio covers retail reporting, text classification, and product analytics.
 
-[Featured dashboard](#featured-dashboard) · [More projects](#more-projects) · [Tools & methods](#tools--methods)
+[Featured dashboard](#featured-dashboard) · [More projects](#more-projects) · [Tools & methods](#tools--methods) · [Music](#music)
 
 ## Featured dashboard
 
@@ -40,6 +40,16 @@ Among Steam hits, which games retain more players than expected for their initia
 
 ## Tools & methods
 
+<p>
+  <img alt="Tableau" src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&amp;logo=tableau&amp;logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white">
+  <img alt="SQL / SQLite" src="https://img.shields.io/badge/SQL%20%2F%20SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white">
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-B64A16?style=flat-square&amp;logo=jupyter&amp;logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-BF3821?style=flat-square&amp;logo=git&amp;logoColor=white">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white">
+</p>
+
 | Area | What I use |
 | --- | --- |
 | Business intelligence | Tableau, dashboard filters, KPI definition and reporting |
@@ -47,3 +57,7 @@ Among Steam hits, which games retain more players than expected for their initia
 | Model evaluation | TF-IDF and TextCNN baselines, grouped validation, precision–recall analysis |
 
 [Portfolio development plan](https://github.com/icecomfort/icecomfort/blob/main/PORTFOLIO_PLAN.md)
+
+## Music
+
+![Music between projects](assets/music.svg)

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 120" width="680" height="120" role="img" aria-labelledby="title">
+  <title id="title">Music between projects</title>
+  <rect x="1" y="1" width="678" height="118" rx="12" fill="#172637" stroke="#33485d" stroke-width="2"/>
+  <circle cx="64" cy="60" r="35" fill="#24394e"/>
+  <path d="M68 72V42l17-4v28M68 54l17-4" fill="none" stroke="#a0c1e0" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="62" cy="73" rx="7" ry="5" fill="#a0c1e0"/>
+  <ellipse cx="79" cy="67" rx="7" ry="5" fill="#a0c1e0"/>
+  <text x="121" y="68" fill="#f4f5f7" font-family="Arial, sans-serif" font-size="23" font-weight="bold">Music between projects</text>
+  <path d="M499 58v4m14-10v16m14-23v30m14-20v10m14-27v44m14-35v26m14-34v42m14-28v14m14-22v30m14-20v10m14-7v4" stroke="#88a9ca" stroke-width="4" stroke-linecap="round"/>
+</svg>
