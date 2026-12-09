@@ -40,14 +40,17 @@ Among Steam hits, which games retain more players than expected for their initia
 
 ## Tools & methods
 
-<p>
-  <img alt="Tableau" src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&amp;logo=tableau&amp;logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
-  <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white">
-  <img alt="SQL / SQLite" src="https://img.shields.io/badge/SQL%20%2F%20SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white">
-  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-B64A16?style=flat-square&amp;logo=jupyter&amp;logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-BF3821?style=flat-square&amp;logo=git&amp;logoColor=white">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white">
+<p align="center">
+  <img src="assets/tools/tableau.svg" width="48" height="48" alt="Tableau" title="Tableau">&nbsp;&nbsp;&nbsp;
+  <img src="assets/tools/python.svg" width="48" height="48" alt="Python" title="Python">&nbsp;&nbsp;&nbsp;
+  <img src="assets/tools/pandas.svg" width="48" height="48" alt="pandas" title="pandas">&nbsp;&nbsp;&nbsp;
+  <img src="assets/tools/sqlite.svg" width="48" height="48" alt="SQLite" title="SQLite">
+</p>
+
+<p align="center">
+  <img src="assets/tools/jupyter.svg" width="48" height="48" alt="Jupyter" title="Jupyter">&nbsp;&nbsp;&nbsp;
+  <img src="assets/tools/git.svg" width="48" height="48" alt="Git" title="Git">&nbsp;&nbsp;&nbsp;
+  <img src="assets/tools/github.svg" width="48" height="48" alt="GitHub" title="GitHub">
 </p>
 
 | Area | What I use |
@@ -60,6 +63,16 @@ Among Steam hits, which games retain more players than expected for their initia
 
 ## Music
 
-[![Music between projects](assets/music.svg)](https://open.spotify.com/track/6koWevx9MqN6efQ6qreIbm)
+<p align="center">
+  <a href="https://open.spotify.com/track/5KD6AEm19QnMbfWpfoOHMl"><img src="assets/music.svg" alt="Listen to Now That We Don't Talk by Taylor Swift on Spotify"></a>
+</p>
 
-[Listen to A Walk by Tycho on Spotify](https://open.spotify.com/track/6koWevx9MqN6efQ6qreIbm)
+<p align="center">
+  <img src="assets/music-picks.svg" alt="Music picks: Payphone, Bad Friend, and Supercut">
+</p>
+
+<p align="center">
+  <a href="https://open.spotify.com/track/1XGmzt0PVuFgQYYnV2It7A">Payphone</a> ·
+  <a href="https://open.spotify.com/track/3ttyus5nSqQCs9SWMBxDxj">Bad Friend</a> ·
+  <a href="https://open.spotify.com/track/5hCV3Wp2kUWwXYboT7wZQu">Supercut</a>
+</p>

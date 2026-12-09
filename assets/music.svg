@@ -1,10 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 120" width="680" height="120" role="img" aria-labelledby="title">
-  <title id="title">Music between projects</title>
-  <rect x="1" y="1" width="678" height="118" rx="12" fill="#172637" stroke="#33485d" stroke-width="2"/>
-  <circle cx="64" cy="60" r="35" fill="#24394e"/>
-  <path d="M68 72V42l17-4v28M68 54l17-4" fill="none" stroke="#a0c1e0" stroke-width="3" stroke-linejoin="round"/>
-  <ellipse cx="62" cy="73" rx="7" ry="5" fill="#a0c1e0"/>
-  <ellipse cx="79" cy="67" rx="7" ry="5" fill="#a0c1e0"/>
-  <text x="121" y="68" fill="#f4f5f7" font-family="Arial, sans-serif" font-size="23" font-weight="bold">Music between projects</text>
-  <path d="M499 58v4m14-10v16m14-23v30m14-20v10m14-27v44m14-35v26m14-34v42m14-28v14m14-22v30m14-20v10m14-7v4" stroke="#88a9ca" stroke-width="4" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 128" width="520" height="128" role="img">
+  <title>Featured track: Now That We Don't Talk by Taylor Swift</title>
+  <rect x="1" y="1" width="518" height="126" rx="14" fill="#182331" stroke="#445467" stroke-width="2"/>
+  <g fill="#edf3f9" font-family="Arial, sans-serif">
+    <rect x="20" y="20" width="88" height="88" rx="10" fill="#365575"/>
+    <circle cx="64" cy="64" r="27" fill="#a9cade"/>
+    <circle cx="64" cy="64" r="17" fill="none" stroke="#365575" opacity=".6"/>
+    <circle cx="64" cy="64" r="5" fill="#365575"/>
+    <text x="128" y="36" fill="#acd3e9" font-size="12" font-weight="bold">FEATURED TRACK</text>
+    <text x="128" y="63" font-size="20" font-weight="bold">Now That We Don't Talk</text>
+    <text x="128" y="86" fill="#b8c7d7" font-size="14">Taylor Swift · Taylor's Version</text>
+    <circle cx="473" cy="64" r="20" fill="#a9cade"/>
+    <path d="M469 55v18l12-9z" fill="#182331"/></g>
 </svg>
