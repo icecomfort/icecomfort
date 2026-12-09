@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/music-picks.svg" width="800" alt="Fifteen music picks with album covers, grouped into dream pop and indie, rock and stage, and art pop and ballads. Open the song links below for the full track list.">
+  <img src="assets/music-picks-cards.svg" width="800" alt="Fifteen music picks with album covers, grouped into dream pop and indie, rock and stage, and art pop and ballads. Open the song links below for the full track list.">
 </p>
 
 <details>
@@ -30,7 +30,7 @@
 **Art pop &amp; ballads**
 
 - [Babooshka](https://open.spotify.com/track/1yrzbnupT8qq0HDgqvJqX8) · Kate Bush
-- [最長的電影](https://open.spotify.com/track/4J1vA4sgG6FJ1j21UugbtH) · Jay Chou
+- [Still Loving You](https://open.spotify.com/track/3vdFeWcQpKU1GSjjtq51iI) · Scorpions
 - [Living Legend](https://open.spotify.com/track/6pZ9Nj3vzj1RW4ZkR9GcQ9) · Lana Del Rey
 - [Arcadia](https://open.spotify.com/track/0MOvmhiAMrRT0cfo7yil4i) · Lana Del Rey
 - [If You Lie Down With Me](https://open.spotify.com/track/6zSwyetfoAPuHQR3X5g2lB) · Lana Del Rey
