@@ -6,13 +6,7 @@ I define business metrics, check data quality, and turn analysis into decisions.
 
 My projects use transaction data, film reviews, and game data to answer questions about sales performance, spoiler detection, and player retention.
 
-[Analytics projects](#analytics-projects-) · [Featured music](#music-) · [Music picks](#music-picks)
-
-# Music 🎧
-
-<p align="center">
-  <a href="https://open.spotify.com/track/1LzNfuep1bnAUR9skqdHCK"><img src="assets/music-featured.svg" width="466" alt="Featured track: Fade Into You by Mazzy Star. Open in Spotify."></a>
-</p>
+[Analytics projects](#analytics-projects-) · [Music picks](#music-picks)
 
 # Analytics projects 📊
 
@@ -77,6 +71,10 @@ November led at <b>£1.46M</b> in net sales. January recorded the highest booked
 [Portfolio development plan](https://github.com/icecomfort/icecomfort/blob/main/PORTFOLIO_PLAN.md)
 
 # Music Picks
+
+<p align="center">
+  <a href="https://open.spotify.com/track/1LzNfuep1bnAUR9skqdHCK"><img src="assets/music-featured.svg" width="466" alt="Featured track: Fade Into You by Mazzy Star. Open in Spotify."></a>
+</p>
 
 <p align="center">
   <img src="assets/music-picks.svg" width="800" alt="Fifteen music picks with album covers, grouped into indie and alternative, rock ballads and anthems, and pop and musical theatre.">
