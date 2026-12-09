@@ -1,6 +1,6 @@
-**Irene Wang · Data Analyst · Business Analyst**
+**Irene Wang · Analytics Portfolio**
 
-I define business metrics, check data quality, and turn analysis into decisions. This portfolio covers retail reporting, text classification, and product analytics.
+I’m interested in retail and business analytics. My projects use transaction data, film reviews, and game data to answer questions about sales performance, spoiler detection, and player retention.
 
 # Music 🎧
 
@@ -8,31 +8,29 @@ I define business metrics, check data quality, and turn analysis into decisions.
   <a href="https://open.spotify.com/track/1LzNfuep1bnAUR9skqdHCK"><img src="assets/music-featured.svg" width="466" alt="Featured track: Fade Into You by Mazzy Star. Open in Spotify."></a>
 </p>
 
-<p align="center">
-  <img src="assets/music-picks.svg" width="800" alt="Fifteen music picks with album covers, grouped into indie and alternative, rock ballads and anthems, and pop and musical theatre.">
-</p>
-
 # Analytics projects 📊
+
+<h2><a href="https://github.com/icecomfort/retail-sales-operations#readme">Retail Sales &amp; Operations Analytics</a></h2>
+
+Where did sales peak, how concentrated were they in the UK, and which booked reversals warrant investigation?
+
+<b>£9.33M</b> net sales · <b>19,140</b> sales orders · <b>6.91%</b> booked reversal rate.
+
+[![Retail dashboard preview showing sales, market mix, and monthly reversal rates](https://raw.githubusercontent.com/icecomfort/retail-sales-operations/main/docs/dashboard-preview.png)](https://github.com/icecomfort/retail-sales-operations#readme)
+
+November led at <b>£1.46M</b> in net sales. January recorded the highest booked reversal rate at <b>19.0%</b>, making it a starting point for reviewing reversal entries.
+
+<sub><a href="https://github.com/icecomfort/retail-sales-operations#readme">Methodology</a> · <a href="https://github.com/icecomfort/retail-sales-operations/raw/refs/heads/main/tableau/retail-sales-operations.twbx">Tableau workbook</a> · <a href="https://github.com/icecomfort/retail-sales-operations/blob/main/docs/validated-kpis.json">KPI validation</a></sub>
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/icecomfort/retail-sales-operations#readme">Retail Sales &amp; Operations Analytics</a></h3>
-      Where did sales peak, how concentrated were they in the UK, and which booked reversals warrant investigation?
-      <br><br>
-      <b>£9.33M</b> net sales · <b>19,140</b> sales orders · <b>6.91%</b> booked reversal rate.
-      <br><br>
-      November led at <b>£1.46M</b> in net sales. January recorded the highest booked reversal rate at <b>19.0%</b>, making it a starting point for reviewing reversal entries.
-      <br><br>
-      <sub><a href="https://github.com/icecomfort/retail-sales-operations#readme">Methodology</a> · <a href="https://github.com/icecomfort/retail-sales-operations/raw/refs/heads/main/tableau/retail-sales-operations.twbx">Tableau workbook</a> · <a href="https://github.com/icecomfort/retail-sales-operations/blob/main/docs/validated-kpis.json">KPI validation</a></sub>
-    </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/icecomfort/imdb-spoiler-detection#decision-summary">IMDb Spoiler Detection</a></h3>
       Which text classifier is a better starting point for flagging spoiler reviews? On held-out titles, the full-review TF-IDF baseline reached <b>0.538 spoiler F1</b>, compared with <b>0.499</b> for the selected TextCNN.
       <br><br>
       <sub>Python · TF-IDF · TextCNN · title-grouped evaluation · precision–recall analysis</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/rl-ma/steamdb-game-analytics">Steam Game Staying Power</a></h3>
       Among Steam hits, which games retain more players than expected for their initial size and age? In this <b>McGill INSY 684 team project</b>, we defined the outcome and evaluated a model using launch-day inputs. The repository also documents a prediction demo and drift monitoring.
       <br><br>
@@ -40,8 +38,6 @@ I define business metrics, check data quality, and turn analysis into decisions.
     </td>
   </tr>
 </table>
-
-[![Retail dashboard preview showing sales, market mix, and monthly reversal rates](https://raw.githubusercontent.com/icecomfort/retail-sales-operations/main/docs/dashboard-preview.png)](https://github.com/icecomfort/retail-sales-operations#readme)
 
 # Tools & methods 🛠️
 
@@ -65,5 +61,11 @@ I define business metrics, check data quality, and turn analysis into decisions.
 | Model evaluation | TF-IDF and TextCNN baselines, grouped validation, precision–recall analysis |
 
 [Portfolio development plan](https://github.com/icecomfort/icecomfort/blob/main/PORTFOLIO_PLAN.md)
+
+# Music Picks
+
+<p align="center">
+  <img src="assets/music-picks.svg" width="800" alt="Fifteen music picks with album covers, grouped into indie and alternative, rock ballads and anthems, and pop and musical theatre.">
+</p>
 
 <p align="center"><sub>Layout inspired by <a href="https://github.com/andyruwruw#readme">andyruwruw</a>.</sub></p>
