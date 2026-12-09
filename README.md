@@ -2,9 +2,9 @@
 
 **Data Analyst · Business Analyst**
 
-I define business metrics, check data quality, and turn analysis into decisions. I’m interested in retail and business analytics, especially how reporting can help teams understand what changed and decide where to investigate.
+Hi, I’m Irene! I’m curious about what happens behind the numbers, especially in retail. I like checking the data, figuring out what changed, and giving people a clear place to look next.
 
-My projects use transaction data, film reviews, and game data to answer questions about sales performance, spoiler detection, and player retention.
+Here you’ll find projects on retail sales and returns, spoilers in movie reviews, and what keeps people playing Steam games. There’s also a little music corner at the bottom. 🎧
 
 [Analytics projects](#analytics-projects-) · [Music picks](#music-picks-)
 
