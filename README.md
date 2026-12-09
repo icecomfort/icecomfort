@@ -5,13 +5,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/music-picks-cards.svg" width="800" alt="Fifteen music picks with album covers, grouped into dream pop and indie, rock and stage, and art pop and ballads. Open the song links below for the full track list.">
+  <img src="assets/music-picks-by-genre.svg" width="800" alt="Fifteen music picks with album covers, grouped into indie and alternative, rock ballads and anthems, and pop and musical theatre. Open the song links below for the full track list.">
 </p>
 
 <details>
 <summary>Spotify song links</summary>
 
-**Dream pop &amp; indie**
+**Indie &amp; alternative**
 
 - [No Surprises](https://open.spotify.com/track/4uBzDO9wmPEXBKhfwAlMFJ) · Radiohead
 - [The Other Side Of Paradise](https://open.spotify.com/track/0rRjGruFonCGOt0S5zAJNQ) · Glass Animals
@@ -19,21 +19,21 @@
 - [Between The Bars](https://open.spotify.com/track/52Bg6oaos7twR7IUtEpqcE) · Elliott Smith
 - [The Killing Moon](https://open.spotify.com/track/35E2eKIEXXnP5q9L51iOAk) · Echo &amp; the Bunnymen
 
-**Rock &amp; stage**
+**Rock ballads &amp; anthems**
 
 - [Bohemian Rhapsody](https://open.spotify.com/track/3z8h0TU7ReDPLIbEnYhWZb) · Queen
 - [All I Wanted](https://open.spotify.com/track/1Bv3h7Vc4AaYA2BcSM3rVd) · Paramore
 - [My Immortal (Band Version)](https://open.spotify.com/track/6MvGz9TuT9exMFmd6PoNso) · Evanescence
-- [Haunted (Taylor’s Version)](https://open.spotify.com/track/4tMzIAFTFdqGBQLdfbPces) · Taylor Swift
-- [The Ballad of Jane Doe](https://open.spotify.com/track/49qujGctHLuEXF35sWwG2c) · Emily Rohm · Ride the Cyclone
+- [Still Loving You](https://open.spotify.com/track/3vdFeWcQpKU1GSjjtq51iI) · Scorpions
+- [Unintended](https://open.spotify.com/track/6kyxQuFD38mo4S3urD2Wkw) · Muse
 
-**Art pop &amp; ballads**
+**Pop &amp; musical theatre**
 
 - [Babooshka](https://open.spotify.com/track/1yrzbnupT8qq0HDgqvJqX8) · Kate Bush
-- [Still Loving You](https://open.spotify.com/track/3vdFeWcQpKU1GSjjtq51iI) · Scorpions
+- [Haunted (Taylor’s Version)](https://open.spotify.com/track/4tMzIAFTFdqGBQLdfbPces) · Taylor Swift
 - [Living Legend](https://open.spotify.com/track/6pZ9Nj3vzj1RW4ZkR9GcQ9) · Lana Del Rey
-- [Arcadia](https://open.spotify.com/track/0MOvmhiAMrRT0cfo7yil4i) · Lana Del Rey
-- [If You Lie Down With Me](https://open.spotify.com/track/6zSwyetfoAPuHQR3X5g2lB) · Lana Del Rey
+- [Kaleidoscope](https://open.spotify.com/track/5nMuwcyQ0rlDjFQ4X8tltL) · Chappell Roan
+- [The Ballad of Jane Doe](https://open.spotify.com/track/49qujGctHLuEXF35sWwG2c) · Emily Rohm · Ride the Cyclone
 
 </details>
 
