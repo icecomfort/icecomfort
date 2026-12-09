@@ -9,7 +9,7 @@ I define business metrics, check data quality, and turn analysis into decisions.
 </p>
 
 <p align="center">
-  <img src="assets/music-picks-by-genre.svg" width="800" alt="Fifteen music picks with album covers, grouped into indie and alternative, rock ballads and anthems, and pop and musical theatre.">
+  <img src="assets/music-picks.svg" width="800" alt="Fifteen music picks with album covers, grouped into indie and alternative, rock ballads and anthems, and pop and musical theatre.">
 </p>
 
 # Analytics projects 📊
