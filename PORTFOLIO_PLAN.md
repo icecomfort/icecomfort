@@ -1,4 +1,4 @@
-# BUSA 697 Portfolio Plan
+# Portfolio Plan
 
 **Portfolio** · [github.com/icecomfort](https://github.com/icecomfort)
 
