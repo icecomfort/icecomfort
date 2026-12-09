@@ -11,26 +11,25 @@ My projects use transaction data, film reviews, and game data to answer question
 # Analytics projects 📊
 
 <table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/icecomfort/retail-sales-operations#readme">Retail Sales &amp; Operations Analytics</a></h3>
-      Where did retail sales peak, and which booked reversals warrant review? The analysis tracks <b>£9.33M in net sales</b> and identifies January as the month with the highest booked reversal rate.
-      <br><br>
-      <sub>Tableau · KPI validation · sales and reversal analysis</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/icecomfort/imdb-spoiler-detection#decision-summary">IMDb Spoiler Detection</a></h3>
-      Which model better flags spoiler reviews? On held-out titles, TF-IDF reached <b>0.538 spoiler F1</b>, compared with <b>0.499</b> for the selected TextCNN.
-      <br><br>
-      <sub>Python · TF-IDF · TextCNN · title-grouped evaluation</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/rl-ma/steamdb-game-analytics">Steam Game Staying Power</a></h3>
-      Can launch-day data predict which Steam hits retain more players than expected? In this <b>McGill INSY 684 team project</b>, we defined the outcome and evaluated a model using launch-day inputs.
-      <br><br>
-      <sub>Outcome definition · predictive modelling · drift monitoring</sub>
-    </td>
-  </tr>
+  <thead>
+    <tr>
+      <th width="33%" align="left" valign="top"><a href="https://github.com/icecomfort/retail-sales-operations#readme">Retail Sales &amp; Operations Analytics</a></th>
+      <th width="33%" align="left" valign="top"><a href="https://github.com/icecomfort/imdb-spoiler-detection#decision-summary">IMDb Spoiler Detection</a></th>
+      <th width="33%" align="left" valign="top"><a href="https://github.com/rl-ma/steamdb-game-analytics">Steam Game Staying Power</a></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">Where did retail sales peak, and which booked reversals warrant review? The analysis tracks <b>£9.33M in net sales</b> and identifies January as the month with the highest booked reversal rate.</td>
+      <td valign="top">Which model better flags spoiler reviews? On held-out titles, TF-IDF reached <b>0.538 spoiler F1</b>, compared with <b>0.499</b> for the selected TextCNN.</td>
+      <td valign="top">Can launch-day data predict which Steam hits retain more players than expected? In this <b>McGill INSY 684 team project</b>, we defined the outcome and evaluated a model using launch-day inputs.</td>
+    </tr>
+    <tr>
+      <td valign="top"><sub>Tableau · KPI validation · sales and reversal analysis</sub></td>
+      <td valign="top"><sub>Python · TF-IDF · TextCNN · title-grouped evaluation</sub></td>
+      <td valign="top"><sub>Outcome definition · predictive modelling · drift monitoring</sub></td>
+    </tr>
+  </tbody>
 </table>
 
 # Tools & methods 🛠️
