@@ -64,7 +64,7 @@ Among Steam hits, which games retain more players than expected for their initia
 ## Music
 
 <p align="center">
-  <a href="https://open.spotify.com/track/1LzNfuep1bnAUR9skqdHCK"><img src="assets/music.svg" width="466" alt="Featured track: Fade Into You by Mazzy Star. Open in Spotify."></a>
+  <a href="https://open.spotify.com/track/1LzNfuep1bnAUR9skqdHCK"><img src="assets/music-featured.svg" width="466" alt="Featured track: Fade Into You by Mazzy Star. Open in Spotify."></a>
 </p>
 
 <p align="center">

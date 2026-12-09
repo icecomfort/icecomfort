@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="466" height="125" viewBox="0 0 466 125" role="img" aria-labelledby="title">
+  <title id="title">Featured track: Fade Into You by Mazzy Star</title>
+  <style>
+    text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .heading { fill: #737373; font-size: 18px; font-weight: 600; text-anchor: middle; }
+    .card { fill: #fff; fill-opacity: .86; stroke: #888; stroke-opacity: .28; }
+    .song { fill: #202124; font-size: 14px; font-weight: 600; }
+    .artist { fill: #424242; font-size: 14px; }
+     .bar { fill: #aab94e; fill-opacity: .65; transform-box: fill-box; animation: pulse 1.7s ease-in-out infinite; }
+    .left { transform-origin: right; }
+    .right { transform-origin: left; }
+    @keyframes pulse { 0%, 100% { transform: scaleX(.46); } 50% { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
+  </style>
+  <text x="233" y="23" class="heading">featured track</text>
+  <rect class="bar left" style="animation-delay: 0s" x="55" y="54" width="62" height="10" rx="1"/>
+  <rect class="bar right" style="animation-delay: 0s" x="349" y="54" width="62" height="10" rx="1"/>
+  <rect class="bar left" style="animation-delay: -0.26s" x="55" y="68" width="62" height="10" rx="1"/>
+  <rect class="bar right" style="animation-delay: -0.26s" x="349" y="68" width="62" height="10" rx="1"/>
+  <rect class="bar left" style="animation-delay: -0.52s" x="55" y="82" width="62" height="10" rx="1"/>
+  <rect class="bar right" style="animation-delay: -0.52s" x="349" y="82" width="62" height="10" rx="1"/>
+  <rect class="card" x="117" y="40" width="232" height="70" rx="5"/>
+  <image x="125" y="51" width="48" height="48" href="data:image/jpeg;base64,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"/>
+  <text x="181" y="67" class="song">Fade Into You</text>
+  <text x="181" y="85" class="artist" style="font-size:12px">Mazzy Star</text>
+  <rect x="181" y="92" width="154" height="5" rx="2.5" fill="#e1e4e8"/>
+</svg>
